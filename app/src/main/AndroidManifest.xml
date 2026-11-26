@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Log_reg">
+        <activity
+            android:name=".activity_correct_answer"
+            android:exported="false" />
+        <activity
+            android:name=".activity_coding_interface"
+            android:exported="false" />
+        <activity
+            android:name=".item_coding_question"
+            android:exported="false" />
+        <activity
+            android:name=".activity_coding_question_list"
+            android:exported="false" />
+        <activity
+            android:name=".design_check"
+            android:exported="false" />
+        <activity
+            android:name=".dialog_detail_experience"
+            android:exported="false" />
+        <activity
+            android:name=".dialog_add_experience"
+            android:exported="false" />
+        <activity
+            android:name=".item_experience"
+            android:exported="false" />
+        <activity
+            android:name=".activity_experience"
+            android:exported="false" />
+        <activity
+            android:name=".quiz_result"
+            android:exported="false" />
+        <activity
+            android:name=".quiz"
+            android:exported="false" />
+        <activity
+            android:name=".quiz_selection"
+            android:exported="false" />
+        <activity
+            android:name=".aptitude_category"
+            android:exported="false" />
+        <activity
+            android:name=".aptitude_test"
+            android:exported="false" />
+        <activity
+            android:name=".user_profile"
+            android:exported="false" />
+        <activity
+            android:name=".all_users"
+            android:exported="false" />
+        <activity
+            android:name=".item_user_row"
+            android:exported="false" /> <!-- <activity -->
+        <!-- android:name=".MainActivity_item_user_row" -->
+        <!-- android:exported="false" /> -->
+        <!-- <activity -->
+        <!-- android:name=".MainActivity_all_users" -->
+        <!-- android:exported="false" /> -->
+        <activity
+            android:name=".MainActivity_index"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_sign"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_log"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>

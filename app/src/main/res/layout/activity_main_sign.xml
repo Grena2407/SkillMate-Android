@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context=".MainActivity_sign">
+
+    <!-- Back Arrow Button -->
+
+<!--    <EditText-->
+<!--        android:id="@+id/input_password_sign2"-->
+<!--        android:layout_width="363dp"-->
+<!--        android:layout_height="55dp"-->
+<!--        android:layout_marginTop="16dp"-->
+<!--        android:autofillHints="password"-->
+<!--        android:background="@drawable/edittext_background"-->
+<!--        android:drawablePadding="12dp"-->
+<!--        android:hint="@string/re_enter_password"-->
+<!--        android:inputType="textPassword"-->
+<!--        android:paddingStart="16dp"-->
+<!--        android:paddingEnd="16dp"-->
+<!--        app:layout_constraintEnd_toEndOf="@+id/input_password_sign"-->
+<!--        app:layout_constraintStart_toStartOf="@+id/input_password_sign"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/input_password_sign" />-->
+
+    <ImageView
+        android:id="@+id/back_arrow_sign"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@android:drawable/checkbox_off_background"
+        android:onClick="openhome"
+        android:padding="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@android:drawable/ic_menu_revert"
+        app:tint="#1A5319"
+        tools:ignore="ContentDescription" />
+
+    <!-- "Register" Title -->
+    <TextView
+        android:id="@+id/title_register"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/register"
+        android:textColor="#009688"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/input_full_name_sign"
+        app:layout_constraintTop_toBottomOf="@id/back_arrow_sign" />
+
+    <!-- Leaf Image next to Title -->
+
+    <!-- "Create your new account" Subtitle -->
+    <TextView
+        android:id="@+id/subtitle_register"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/create_your_new_account"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="@+id/title_register"
+        app:layout_constraintTop_toBottomOf="@id/title_register" />
+
+    <!-- Full Name Input Field ___android:drawableStart="@drawable/ic_person"-->
+    <EditText
+        android:id="@+id/input_full_name_sign"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="24dp"
+        android:autofillHints="name"
+        android:background="@drawable/edittext_background"
+        android:drawablePadding="12dp"
+        android:hint="@string/full_name"
+        android:inputType="textPersonName"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/subtitle_register" />
+
+    <!-- Email Input Field ___android:drawableStart="@drawable/ic_email"-->
+    <EditText
+        android:id="@+id/input_email_sign"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="16dp"
+        android:autofillHints="emailAddress"
+        android:background="@drawable/edittext_background"
+        android:drawablePadding="12dp"
+        android:hint="@string/user_gmail_com"
+        android:inputType="textEmailAddress"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintEnd_toEndOf="@id/input_full_name_sign"
+        app:layout_constraintStart_toStartOf="@id/input_full_name_sign"
+        app:layout_constraintTop_toBottomOf="@id/input_full_name_sign" />
+
+    <!-- Password Input Field ___android:drawableStart="@drawable/ic_lock"-->
+<!--    <EditText-->
+<!--        android:id="@+id/input_password_sign"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="55dp"-->
+<!--        android:layout_marginTop="16dp"-->
+<!--        android:autofillHints="password"-->
+<!--        android:background="@drawable/edittext_background"-->
+<!--        android:drawablePadding="12dp"-->
+<!--        android:hint="@string/password"-->
+<!--        android:inputType="textPassword"-->
+<!--        android:paddingStart="16dp"-->
+<!--        android:paddingEnd="16dp"-->
+<!--        app:layout_constraintEnd_toEndOf="@id/input_email_sign"-->
+<!--        app:layout_constraintStart_toStartOf="@id/input_email_sign"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/input_email_sign" />-->
+
+    <!-- Password Input Field with a visibility toggle -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/input_layout_password"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:layout_constraintEnd_toEndOf="@id/input_email_sign"
+        app:layout_constraintStart_toStartOf="@id/input_email_sign"
+        app:layout_constraintTop_toBottomOf="@id/input_email_sign"
+        app:passwordToggleEnabled="true">  <!-- This is the line that adds the eye icon -->
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/input_password_sign"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edittext_background"
+            android:drawablePadding="12dp"
+            android:hint="@string/password"
+            android:inputType="textPassword"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+    <!-- Password Input Field with a visibility toggle -->
+    <!-- Re-enter Password Input Field with a visibility toggle -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/input_layout_password2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:layout_constraintEnd_toEndOf="@+id/input_layout_password"
+        app:layout_constraintStart_toStartOf="@+id/input_layout_password"
+        app:layout_constraintTop_toBottomOf="@+id/input_layout_password"
+        app:passwordToggleEnabled="true"> <!-- This enables the eye icon -->
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/input_password_sign2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edittext_background"
+            android:drawablePadding="12dp"
+            android:hint="@string/re_enter_password"
+            android:inputType="textPassword"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp" />
+
+
+
+
+    <!-- "Register" Button (labeled "Login" in image, but should be "Register") -->
+
+    <!-- "Or continue with" Text -->
+
+    <!-- Social Media Icons Layout _android:src="@drawable/ic_facebook" _android:src="@drawable/ic_google" _android:src="@drawable/ic_apple"-->
+
+    <!-- "Already have an account?" Sign In Link -->
+
+    <Button
+        android:id="@+id/button_register"
+        android:layout_width="363dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#80211E1E"
+        android:onClick="checkreg"
+        android:text="Register"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        app:cornerRadius="30dp"
+        app:layout_constraintEnd_toEndOf="@+id/input_password_sign2"
+        app:layout_constraintStart_toStartOf="@+id/input_password_sign2"
+        app:layout_constraintTop_toBottomOf="@+id/input_password_sign2" />
+
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="92dp"
+        android:text="@string/already_have_an_account"
+        android:textColor="@color/black"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/input_layout_password2"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <TextView
+        android:id="@+id/link_to_signin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="116dp"
+        android:onClick="openlog"
+        android:text="@string/sign_in"
+        android:textColor="#009688"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/input_layout_password2"
+        app:layout_constraintVertical_bias="0.5" />
+</androidx.constraintlayout.widget.ConstraintLayout>
